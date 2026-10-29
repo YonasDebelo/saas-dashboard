@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-title">
+            <h1>Dashboard</h1>
+            <p>Welcome back! Here's an overview of your workspace.</p>
+        </div>
+        <p class="header-date">October 2026</p>
+
+    </header>
+    <div class="dashboard-layout">
+
+        <aside class="side-bar">
+            <h2>DashFlow</h2>
+
+            <nav aria-label="Main navigation">
+                <!-- Navigation links go here -->
+                <ul>
+                    <li><a href="#overview" class="is-active">Overview</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#analytics">Analytics</a></li>
+                    <li><a href="#settings">Settings</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-section">
+            <section class="overview">
+                <h2>Overview</h2>
+                <p>Welcome to your SaaS dashboard. Here you can manage your projects, view analytics, and adjust
+                    settings.</p>
+                <div class="overview-cards">
+                    <article class="card">
+                        <h3>Total Projects</h3>
+                        <p class="amount">24</p>
+                        <p class="card-description">Across your workspace</p>
+                    </article>
+                    <article class="card">
+                        <h3>Active Tasks</h3>
+                        <p class="amount">128</p>
+                        <p class="card-description">Tasks in progress</p>
+                    </article>
+                    <article class="card">
+                        <h3>Projects Completed</h3>
+                        <p class="amount">86</p>
+                        <p class="card-description">Tasks completed</p>
+                    </article>
+                    <article class="card">
+                        <h3>Team Members</h3>
+                        <p class="amount">12</p>
+                        <p class="card-description">People on your team</p>
+                    </article>
+                </div>
+            </section>
+            <section class="projects" id="projects">
+                <h2>Recent Projects</h2>
+                <p>Track the status of your latest projects.</p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Project Name</th>
+                                <th scope="col">Status</th>
+                                <th scope="col">Progress</th>
+                                <th scope="col">Due Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Website Redesign</td>
+
+                                <td class="status-in-progress">In Progress</td>
+
+                                <td>
+                                    <progress value="75" max="100"></progress>
+                                    75%
+                                </td>
+                                <td>Nov 02, 2026</td>
+                            </tr>
+                            <tr>
+                                <td>Mobile App</td>
+
+                                <td class="status-completed">Completed</td>
+
+                                <td>
+                                    <progress value="100" max="100"></progress>
+                                    100%
+                                </td>
+                                <td>Oct 18, 2026</td>
+
+                            </tr>
+                            <tr>
+                                <td>API Integration</td>
+
+                                <td class="status-in-progress">In Progress</td>
+
+                                <td>
+                                    <progress value="45" max="100"></progress>
+                                    45%
+                                </td>
+                                <td>Nov 10, 2026</td>
+                            </tr>
+                            <tr>
+                                <td>Dashboard UI</td>
+                                <td class="status-pending">Pending</td>
+                                <td>
+                                    <progress value="10" max="100"></progress>
+                                    10%
+                                </td>
+                                <td>Nov 15, 2026</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="project-progress">
+                <h2>Project Progress</h2>
+                <p>Visualize the progress of your ongoing projects.</p>
+                <div class="progress-cards">
+                    <article class="progress-card">
+                        <h3 class="project-name" id="website-redesign">Website Redesign</h3>
+                        <p class="completion"><progress value="75" max="100" aria-labelledby="website-redesign"></progress>75%</p>
+                    </article>
+                    <article class="progress-card">
+                        <h3 class="project-name" id="mobile-app">Mobile App</h3>
+                        <p class="completion"><progress value="100" max="100" aria-labelledby="mobile-app"></progress>100%</p>
+                    </article>
+                    <article class="progress-card">
+                        <h3 class="project-name" id="api-integration">API Integration</h3>
+                        <p class="completion"><progress value="45" max="100" aria-labelledby="api-integration"></progress>45%</p>
+                    </article>
+                    <article class="progress-card">
+                        <h3 class="project-name" id="dashboard-ui">Dashboard UI</h3>
+                        <p class="completion"><progress value="10" max="100" aria-labelledby="dashboard-ui"></progress>10%</p>
+                    </article>
+                </div>
+            </section>
+            <section class="activity-section">
+                <h2>Recent Activity</h2>
+                <p>Stay updated with the latest actions in your workspace.</p>
+                <article class="activity">
+                    <h3 class="name">John Doe</h3>
+                    <p class="activity-description">Completed the task "Design Landing Page" in the "Website Redesign"
+                        project.</p>
+                    <time class="activity-time" datetime="2026-11-15T10:00:00Z">2 hours ago</time>
+                </article>
+                <article class="activity">
+                    <h3 class="name">Jane Smith</h3>
+                    <p class="activity-description">Commented on the task "API Endpoint Setup" in the "API
+                        Integration" project.</p>
+                    <time class="activity-time" datetime="2026-11-15T10:00:00Z">5 hours ago</time>
+                </article>
+                <article class="activity">
+                    <h3 class="name">Michael Brown</h3>
+                    <p class="activity-description">Updated the status of the "Mobile App" project to "Completed".</p>
+                    <time class="activity-time" datetime="2026-11-15T10:00:00Z">1 day ago</time>
+                </article>
+                <article class="activity">
+                    <h3 class="name">Sarah Johnson</h3>
+                    <p class="activity-description">Created a new task "User Testing" in the "UX Research" project.</p>
+                    <time class="activity-time" datetime="2026-11-15T10:00:00Z">3 days ago</time>
+                </article>
+            </section>
+
+        </main>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2026 SaaS Dashboard. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
